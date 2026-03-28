@@ -63,12 +63,12 @@ This portfolio website showcases Abdullah Baleid's professional profile, includi
 ## 3. File Structure
 
 ```
-assignment-1/
+assignment-2/
 ├── index.html              # Main HTML file
 ├── css/
 │   └── styles.css          # All styles (3000+ lines)
 ├── js/
-│   └── main.js             # All JavaScript (2100+ lines)
+│   └── script.js           # All JavaScript (2100+ lines)
 ├── assets/
 │   └── images/             # Project images (12 files)
 ├── docs/
@@ -231,11 +231,10 @@ All animations use GSAP with ScrollTrigger:
 
 ### Planned Enhancements
 1. **Backend Integration:** Connect contact form to email service
-2. **Dark/Light Theme Toggle:** User preference support
-3. **Blog Section:** Add article/blog functionality
-4. **Project Filtering:** Category-based filtering
-5. **Internationalization:** Arabic language support
-6. **Analytics:** Add tracking for portfolio views
+2. **Blog Section:** Add article/blog functionality
+3. **Internationalization:** Arabic language support
+4. **Analytics:** Add tracking for portfolio views
+5. **Advanced Accessibility:** Implement more granular ARIA controls
 
 ### Performance Goals
 - Lighthouse score > 90 for all metrics

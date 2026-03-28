@@ -70,12 +70,12 @@ python -m http.server 8000
 ## Project Structure
 
 ```
-assignment-1/
+assignment-2/
 ├── index.html              # Main HTML file
 ├── css/
 │   └── styles.css          # Styles (3000+ lines)
 ├── js/
-│   └── main.js             # JavaScript (2100+ lines)
+│   └── script.js           # JavaScript (2100+ lines)
 ├── assets/
 │   └── images/             # Project images
 ├── docs/
@@ -146,7 +146,7 @@ All AI-generated code was reviewed, understood, and modified to fit project requ
 
 SWE363 - Web Engineering
 King Fahd University of Petroleum & Minerals (KFUPM)
-Assignment 1 - Foundation & AI Integration
+Assignment 2 - Interactive Features & AI Integration
 
 ## License
 
